@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+    <body class="bg-gray-100 flex items-center justify-center min-h-screen">
+        <div class="bg-white shadow-lg rounded-2xl p-8 w-full max-w-md">
+            <h2 class="text-2xl font-bold text-center mb-6">💱 Currency Converter</h2>
+
+            
+            <input type="number" id="amount" placeholder="Enter amount"
+                class="w-full p-3 mb-4 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+
+            
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex flex-col w-5/12">
+                    <label class="mb-1 text-sm text-gray-600">From</label>
+                    <select id="fromCurrency" class="p-2 border rounded-lg">
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="UZS">UZS</option>
+                        <option value="AED">AED</option>
+                    </select>
+                </div>
+
+                <span class="text-xl font-bold">⇆</span>
+
+                <div class="flex flex-col w-5/12">
+                    <label class="mb-1 text-sm text-gray-600">To</label>
+                    <select id="toCurrency" class="p-2 border rounded-lg">
+                        <option value="UZS">UZS</option>
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="AED">AED</option>
+                    </select>
+                </div>
+            </div>
+
+            
+            <button id="getRateBtn" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition">
+                Get Exchange Rate
+            </button>
+
+            
+            <p id="result" class="mt-6 text-center text-lg font-semibold text-gray-800">
+                Result will appear here
+            </p>
+        </div>
+
+
+
+        <script src="script.js"></script>
+    </body>
+
+    </html>
